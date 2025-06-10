@@ -7,6 +7,8 @@ import talib
 import pygsheets
 from datetime import datetime
 
+import utils.transport
+import utils.session
 # Configuración
 CLIENT_SECRETS_FILE = r"C:\temp\client_secret.json"
 DATE_FORMAT = '%Y-%m-%d %H:%M:%S'
